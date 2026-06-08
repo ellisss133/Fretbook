@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Fretbook</string>
+
+    <string name="search_hint">Search by title or artist</string>
+    <string name="empty_title">Nothing here yet</string>
+    <string name="empty_subtitle">Tap "Song" to add your first one</string>
+    <string name="not_found">Nothing found</string>
+    <string name="fab_add">Song</string>
+    <string name="no_artist">No artist</string>
+
+    <string name="editor_new">New song</string>
+    <string name="editor_edit">Edit</string>
+    <string name="back">Back</string>
+    <string name="practice">Practice</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="add_cover">Add cover</string>
+    <string name="choose_cover">Choose cover</string>
+    <string name="change_cover">Change cover</string>
+    <string name="section_main">General</string>
+    <string name="field_title">Title*</string>
+    <string name="field_artist">Artist</string>
+    <string name="field_description">Description</string>
+    <string name="field_bpm">Tempo (BPM)</string>
+    <string name="section_lyrics">Lyrics</string>
+    <string name="lyrics_hint">Paste or type lyrics…</string>
+    <string name="section_chords">Chords</string>
+    <string name="delete_dialog_title">Delete song?</string>
+    <string name="delete_dialog_text">This action cannot be undone.</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="practice_title">Practice</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="lyrics">Lyrics</string>
+    <string name="lyrics_empty">No lyrics added</string>
+    <string name="scroll">Scroll</string>
+    <string name="scroll_on">Scroll on</string>
+    <string name="to_start">To start</string>
+    <string name="speed">Speed</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="appearance">Appearance</string>
+    <string name="accent_color">Accent color</string>
+    <string name="language">Language</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+</resources>

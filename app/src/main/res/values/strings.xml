@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Fretbook</string>
+
+    <!-- Home -->
+    <string name="search_hint">Поиск по названию или артисту</string>
+    <string name="empty_title">Здесь пока пусто</string>
+    <string name="empty_subtitle">Нажми «Разбор», чтобы добавить первую песню</string>
+    <string name="not_found">Ничего не найдено</string>
+    <string name="fab_add">Разбор</string>
+    <string name="no_artist">Без исполнителя</string>
+
+    <!-- Editor -->
+    <string name="editor_new">Новый разбор</string>
+    <string name="editor_edit">Редактирование</string>
+    <string name="back">Назад</string>
+    <string name="practice">Практика</string>
+    <string name="delete">Удалить</string>
+    <string name="save">Сохранить</string>
+    <string name="add_cover">Добавь обложку</string>
+    <string name="choose_cover">Выбрать обложку</string>
+    <string name="change_cover">Сменить обложку</string>
+    <string name="section_main">Основное</string>
+    <string name="field_title">Название*</string>
+    <string name="field_artist">Исполнитель</string>
+    <string name="field_description">Описание</string>
+    <string name="field_bpm">Темп (BPM)</string>
+    <string name="section_lyrics">Текст песни</string>
+    <string name="lyrics_hint">Вставь или напиши текст…</string>
+    <string name="section_chords">Аккорды</string>
+    <string name="delete_dialog_title">Удалить разбор?</string>
+    <string name="delete_dialog_text">Это действие нельзя отменить.</string>
+    <string name="cancel">Отмена</string>
+
+    <!-- Practice -->
+    <string name="practice_title">Практика</string>
+    <string name="start">Старт</string>
+    <string name="stop">Стоп</string>
+    <string name="lyrics">Текст</string>
+    <string name="lyrics_empty">Текст не добавлен</string>
+    <string name="scroll">Скролл</string>
+    <string name="scroll_on">Скролл вкл</string>
+    <string name="to_start">В начало</string>
+    <string name="speed">Скорость</string>
+
+    <!-- Settings -->
+    <string name="settings">Настройки</string>
+    <string name="appearance">Оформление</string>
+    <string name="accent_color">Цвет акцента</string>
+    <string name="language">Язык</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_system">Системная</string>
+</resources>
